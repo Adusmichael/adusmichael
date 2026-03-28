@@ -1,0 +1,8 @@
+{
+  "name": "SmartBus Nigeria",
+  "description": "Premium city transit app for Abuja commuters. Buy passes, track 52-seater AC buses in real-time, and board with QR/OTP across Kuje, Suleja, Gwagwalada, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
